@@ -45,6 +45,9 @@ considerar a chave comprometida.
 ## Revisao de 20-12-2026
 
 - Chave da OpenAI removida do codigo (agora `OPENAI_API_KEY` via ambiente) + `.env.example`.
+- Chatbot (Streamlit): corrigido `if not "x" in dict` -> `if "x" not in dict`; erro amigavel quando falta a chave ou a API falha; modelo configuravel por `OPENAI_MODEL`.
+- Chat Flask: corrigido `SECRET` -> `SECRET_KEY` (nome que o Flask usa de verdade), chave via ambiente, CORS restrito a mesma origem, mensagens vazias ignoradas.
+- Removido `Alternativo/index.html`, identico a `templates/index.html` (quarentena).
 - `.gitignore` para `__pycache__`, `.ipynb_checkpoints`, `.env` e venvs.
 - `requirements.txt` com as dependencias reais (extraidas dos imports dos scripts/notebooks).
 - Este README com o mapa das aulas.
