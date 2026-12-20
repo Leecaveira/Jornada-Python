@@ -7,10 +7,14 @@
 
 # streamlit - frontend e backend
 
+import os
+
 import streamlit as st
 from openai import OpenAI
 
-modelo = OpenAI(api_key="***CHAVE REMOVIDA***")
+# A chave NÃO fica no código: defina OPENAI_API_KEY no ambiente
+# (ex.: `export OPENAI_API_KEY="..."` ou um arquivo .env carregado pelo seu shell).
+modelo = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 st.write("### ChatBot com IA") # markdown
 

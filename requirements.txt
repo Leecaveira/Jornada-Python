@@ -1,0 +1,18 @@
+# Aula 1 - automacao
+pyautogui
+pandas
+
+# Aula 2 - analise de dados
+pandas
+plotly
+
+# Aula 3 - machine learning
+pandas
+scikit-learn
+
+# Aula 4 - chatbot
+streamlit
+openai
+flask
+flask-socketio
+simple-websocket
